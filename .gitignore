@@ -1,0 +1,11 @@
+# Temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Archives and downloads
+*.tar
+*.tar.gz
+*.zip
